@@ -1,0 +1,19 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: traefik
+  namespace: argocd
+spec:
+  project: default
+  source:
+    chart: traefik
+    repoURL: git@github.boschdevcloud.com:DLI2HC/argocd_test.git
+    targetRevision: main
+    path: base/traefik
+  destination:
+    server: "https://kubernetes.default.svc"
+    namespace: traefik
+  syncPolicy:
+    automated: {}
+    syncOptions:
+    - Prune=false
