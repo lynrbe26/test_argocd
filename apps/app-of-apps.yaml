@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     chart: traefik
-    repoURL: git@github.boschdevcloud.com:DLI2HC/argocd_test.git
+    repoURL: git@github.com:lynrbe26/test_argocd.git
     targetRevision: main
     path: apps
   destination:
